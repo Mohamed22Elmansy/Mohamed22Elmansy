@@ -21,13 +21,29 @@ I have hands-on experience with Linux administration, network configuration, tro
 | Cloud | AWS Fundamentals |
 | IT Infrastructure | System Administration, Troubleshooting |
 
- 🚀 Featured Projects
+  🚀 Featured Projects
 
-- **Linux Administration Labs** – User management, permissions, ACLs, groups, and Linux security.
-- **Networking Infrastructure Lab** – LAN configuration, network troubleshooting, and server connectivity.
-- **Windows Server Lab** – Windows Server administration and Active Directory fundamentals.
-- **Docker & DevOps Labs** – Container management and basic automation.
-- **Rocky Linux Server Lab** – Practical Linux administration and server management.
+ 1. Rocky Linux Administration Lab
+- Practiced Linux system administration using Rocky Linux in a VMware virtual environment.
+- Managed users, groups, file permissions, and ownership.
+- Configured ACLs and practiced SUID, SGID, and Sticky Bit permissions.
+- Organized directories and practiced basic backup and access management.
+
+**Technologies:** Rocky Linux, VMware Workstation, Linux Administration.
+
+ 2. Small Office Network & Local Server
+- Designed and implemented a local area network (LAN) at Wahid Shoe Factory.
+- Configured a local server to support internal resource sharing and connectivity.
+- Connected multiple devices and troubleshot network and hardware issues.
+
+**Technologies:** Networking, LAN, Server Configuration, IT Support.
+
+ 3. Advanced Driver Assistance System (ADAS)
+- Worked on a graduation project integrating Adaptive Cruise Control (ACC), Lane Keeping Assist (LKA), and Automatic Emergency Braking (AEB).
+- Implemented driver assistance features focused on vehicle safety and obstacle detection.
+- Achieved 95% obstacle detection accuracy during simulation testing.
+
+**Technologies:** C#, Computer Vision, Image Processing, Simulation.
 
  🎓 Education
 
