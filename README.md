@@ -59,9 +59,11 @@ Graduation Grade: Excellent with Honors
 
 Currently learning and building hands-on projects in Linux, Networking, Virtualization, Automation, and Cloud Computing.
 
- 📫 Connect With Me
+ ## 📫 Connect With Me
 
-- GitHub: [Mohamed22Elmansy](https://github.com/Mohamed22Elmansy)
-- Location: Egypt
+- **LinkedIn: [Mohamed Elmansy](https://www.linkedin.com/in/mohamed-elmansy-77235a1b9)
+- **GitHub: [Mohamed22Elmansy](https://github.com/Mohamed22Elmansy)
+- **Location: Egypt
+
 
 ⭐ Always learning, building, and improving.
